@@ -1,0 +1,9 @@
+[package]
+name = "fetch-txs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitcoin = { version = "0.32", default-features = false }
+ureq = { version = "3", default-features = false }
+
